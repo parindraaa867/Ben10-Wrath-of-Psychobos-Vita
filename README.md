@@ -13,16 +13,19 @@ Ported with Unity 2018.2.19F1, based on the decompiled Android version of this g
 
 ## Installation
 
-No VPK is provided directly. The release contains an xdelta patch that must be
+The VPK is only a stub without the game data. The data comes as an xdelta patch that must be
 applied to your own copy of the original game.
 You need `main.7031.com.turner.wrathofpsychobos1.obb` from the Android version (MUST BE THE ORIGINAL FILE)
 
-1. Download [xdelta3](https://github.com/jmacd/xdelta/releases) and put `xdelta3.exe`, the OBB and `Ben10.xdelta` in the same folder
-2. Open a command prompt in that folder and run:
+1. Install `Ben10_Stub.vpk` on your Vita with VitaShell
+2. Download [xdelta3](https://github.com/jmacd/xdelta/releases) and put `xdelta3.exe`, the OBB and `Ben10Data.xdelta` in the same folder
+3. Open a command prompt in that folder and run:
 
-`./xdelta3 -d -B 268435456 -s main.7031.com.turner.wrathofpsychobos1.obb Ben10.xdelta Ben10.vpk`
+`./xdelta3 -d -B 268435456 -s main.7031.com.turner.wrathofpsychobos1.obb Ben10Data.xdelta Ben10Data.zip`
 
-3. Install `Ben10.vpk` on your Vita with VitaShell
+4. Extract `Ben10Data.zip` and copy its contents into `ux0:app/BTWP00001/`
+and merge with the existing files
+5. Launch the game
 
 If xdelta3 gives an error, your OBB is a different version. The right one is 167,076,073 bytes, SHA-256:
 
