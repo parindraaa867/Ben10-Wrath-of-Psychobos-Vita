@@ -7,7 +7,7 @@ Ported with Unity 2018.2.19F1, based on the decompiled Android version of this g
 <img width="960" height="544" alt="screenshot" src="https://github.com/user-attachments/assets/55749629-64ad-4461-9781-37d06b30d4b8" />
 
 
-- Stick and button controls, touch still works for everything
+- Stick and button controls, touch still works for (mostly) everything!
 - Performance runs up to 60 fps with minor drops during fights; this is with the CPU overclocked to 500mhz, expect more drops on lesser clocks. 
 - Slight graphical changes that take advantage of the Vita and should look better than the original game in some cases. 
 
